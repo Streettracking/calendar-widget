@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_bg">#1C1C1E</color>
+    <color name="widget_stroke">#2E2E33</color>
+    <color name="widget_text">#FFFFFF</color>
+    <color name="widget_text_muted">#9A9AA0</color>
+    <color name="widget_text_faint">#48484D</color>
+    <color name="widget_accent">#0A84FF</color>
+    <color name="widget_on_accent">#FFFFFF</color>
+    <color name="widget_event_bg">#1E3A5F</color>
+    <color name="widget_sheet_bg">#26262A</color>
+    <color name="voice_scrim">#99000000</color>
+</resources>

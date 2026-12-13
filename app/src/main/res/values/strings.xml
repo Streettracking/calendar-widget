@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Календарь-виджет</string>
+    <string name="widget_name">Календарь</string>
+    <string name="widget_description">Месяц с отметками событий и голосовое добавление</string>
+
+    <string name="intro_text">Виджет показывает месяц и отмечает дни, в которые есть события. Нажмите на микрофон в виджете и продиктуйте событие — оно попадёт в Google Календарь.</string>
+    <string name="steps_text">1. Разрешите доступ к календарю и микрофону.\n2. Добавьте виджет на главный экран.\n3. Микрофон в виджете: «завтра в три часа дня встреча с врачом».</string>
+    <string name="footnote">Данные не покидают телефон: виджет работает с календарём напрямую через Android. Распознавание речи выполняет системный сервис.</string>
+
+    <string name="status_granted">Доступ к календарю: разрешён</string>
+    <string name="status_denied">Доступ к календарю: не разрешён — виджет не увидит события</string>
+    <string name="grant_permission">Разрешить доступ</string>
+    <string name="permission_granted">Доступ разрешён</string>
+    <string name="permission_hint_settings">Разрешение можно включить в настройках приложения</string>
+    <string name="add_widget">Добавить виджет</string>
+    <string name="add_widget_manually">Долгое нажатие на главном экране → Виджеты → «Календарь-виджет»</string>
+    <string name="open_calendar">Открыть календарь</string>
+    <string name="no_calendar_app">Не найдено приложение календаря</string>
+    <string name="dictate_event">Продиктовать событие</string>
+
+    <string name="wd_mon">Пн</string>
+    <string name="wd_tue">Вт</string>
+    <string name="wd_wed">Ср</string>
+    <string name="wd_thu">Чт</string>
+    <string name="wd_fri">Пт</string>
+    <string name="wd_sat">Сб</string>
+    <string name="wd_sun">Вс</string>
+
+    <string name="refresh_widget">Обновить виджет</string>
+    <string name="event_without_title">Без названия</string>
+    <string name="event_description_voice">Добавлено голосом через «Календарь-виджет»</string>
+
+    <string name="widget_no_access">Нет доступа к календарю — откройте приложение</string>
+    <string name="widget_no_events">Событий нет</string>
+    <string name="widget_next_event">%1$s, %2$s · %3$s</string>
+    <string name="today">Сегодня</string>
+    <string name="tomorrow">Завтра</string>
+    <string name="all_day">весь день</string>
+
+    <string name="voice_listening">Говорите…</string>
+    <string name="voice_processing">Разбираю…</string>
+    <string name="voice_hint">Например: «завтра в три часа дня встреча с врачом»</string>
+    <string name="voice_added">Добавлено в «%1$s»</string>
+    <string name="voice_undone">Добавление отменено</string>
+    <string name="voice_preview">%1$s · %2$s–%3$s\n%4$s</string>
+    <string name="voice_undo">Отменить добавление</string>
+    <string name="voice_retry">Продиктовать снова</string>
+    <string name="voice_close">Закрыть</string>
+    <string name="voice_error_permission">Нужен доступ к микрофону и календарю</string>
+    <string name="voice_error_no_service">На телефоне не включено распознавание речи. Установите Google и включите «Речевой ввод».</string>
+    <string name="voice_no_title">Не понял, что за событие. Повторите, например: «завтра в 15:00 встреча с врачом»</string>
+    <string name="voice_no_calendar">Нет календаря, в который можно записать событие</string>
+</resources>
