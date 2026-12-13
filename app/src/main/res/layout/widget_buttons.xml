@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_buttons"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:padding="3dp">
+
+    <ImageView
+        android:id="@+id/voice_button"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/button_accent"
+        android:contentDescription="@string/dictate_event"
+        android:padding="4dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_mic"
+        android:tint="@color/widget_on_accent" />
+
+    <ImageView
+        android:id="@+id/calendar_button"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="6dp"
+        android:layout_weight="1"
+        android:background="@drawable/button_plain"
+        android:contentDescription="@string/open_calendar"
+        android:padding="4dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_calendar"
+        android:tint="@color/widget_text" />
+</LinearLayout>
